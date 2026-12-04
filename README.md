@@ -1,8 +1,8 @@
 # WAYFARER: THE LAST RETURN
 
-[![Bounty](https://img.shields.io/badge/make.fun-best%20space%20exploration%20game-blue)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Prize](https://img.shields.io/badge/prize-%24175%20%E2%80%A2%2050%20places-gold)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Status](https://img.shields.io/badge/Gate%20A-73%2F100-brightgreen)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/agungtriyonode/space-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/agungtriyonode/space-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A complete space exploration game for the [make.fun bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200): **"Make the best space exploration game"** — $175, 50 places, closes 7 Dec 2026 19:00 WIB.
 
